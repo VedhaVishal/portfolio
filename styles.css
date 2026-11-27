@@ -129,6 +129,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
 /* Projects */
 .feature { grid-template-columns: 1.05fr 1fr; gap: 32px; padding: 20px; margin-bottom: 24px; align-items: start; }
+.feature.solo { grid-template-columns: 1fr; }
+.feature.solo .feature-body { padding: 8px; }
 .shot { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); display: block; }
 .shot img { transition: transform .4s ease; }
 .shot:hover img { transform: scale(1.02); }

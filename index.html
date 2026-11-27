@@ -121,6 +121,34 @@
       </div>
     </article>
 
+    <article class="card feature solo">
+      <div class="feature-body">
+        <p class="meta">Freelance project · built solo</p>
+        <h3>AI Chat Assistant</h3>
+        <p class="body">A chat assistant for my freelance website that answers visitors' questions about services and prices from a validated catalog, and keeps the conversation on track.</p>
+        <ul class="bullets">
+          <li>Deterministic code handles intent, conversation state and tool calls. A local LLM (Ollama, llama3.2:3b) only phrases selected replies.</li>
+          <li>A retrieval step gives the LLM just the approved facts from an 11-service catalog for each turn, so answers stay grounded.</li>
+          <li>Guardrails: a response validator that blocks unapproved prices and unverified action claims, prompt-injection handling, tool permissions, idempotent retries and template fallbacks.</li>
+          <li>Evaluated with an 88-case golden dataset and two holdout sets: 0 critical failures with the real LLM, against 3 and 7 for the previous version on the earlier 74-case set.</li>
+          <li>Transcripts re-checked with DeepEval (162 checks passed), 146 passing tests, and regression tests built from a live-site failure.</li>
+        </ul>
+        <dl class="stats">
+          <div><dt>Critical failures</dt><dd>0</dd></div>
+          <div><dt>Golden cases</dt><dd>88</dd></div>
+          <div><dt>DeepEval checks</dt><dd>162</dd></div>
+          <div><dt>Tests</dt><dd>146</dd></div>
+        </dl>
+        <ul class="tags">
+          <li>Node.js</li><li>Python</li><li>Ollama</li><li>SQLite</li><li>DeepEval</li><li>LLM guardrails</li>
+        </ul>
+        <div class="card-links">
+          <a class="btn primary" href="https://vedhavishal-freelance.netlify.app/" target="_blank" rel="noopener">Freelance site</a>
+          <a class="btn" href="https://github.com/VedhaVishal/FreeLance" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </article>
+
     <div class="grid">
       <article class="card">
         <p class="meta">Team of 3</p>
@@ -152,9 +180,10 @@
       <div class="skill-row"><h3>Languages</h3><ul class="tags"><li>Java</li><li>Python</li><li>SQL</li><li>HTML</li><li>CSS</li></ul></div>
       <div class="skill-row"><h3>Backend</h3><ul class="tags"><li>Spring Boot</li><li>Spring Data JPA</li><li>REST APIs</li><li>Microservices</li><li>System Design</li></ul></div>
       <div class="skill-row"><h3>Messaging</h3><ul class="tags"><li>Apache Kafka</li></ul></div>
-      <div class="skill-row"><h3>Databases</h3><ul class="tags"><li>MySQL</li><li>PostgreSQL</li></ul></div>
+      <div class="skill-row"><h3>Databases</h3><ul class="tags"><li>MySQL</li><li>PostgreSQL</li><li>SQLite</li></ul></div>
       <div class="skill-row"><h3>DevOps &amp; Cloud</h3><ul class="tags"><li>Docker</li><li>Jenkins</li><li>Git</li><li>Maven</li><li>Caddy</li><li>Azure</li></ul></div>
-      <div class="skill-row"><h3>Testing</h3><ul class="tags"><li>JUnit</li><li>k6</li></ul></div>
+      <div class="skill-row"><h3>Testing</h3><ul class="tags"><li>JUnit</li><li>pytest</li><li>k6</li><li>DeepEval</li></ul></div>
+      <div class="skill-row"><h3>AI</h3><ul class="tags"><li>LLM applications</li><li>Ollama</li><li>LLM evaluation</li><li>Guardrails</li><li>CNN</li></ul></div>
       <div class="skill-row"><h3>Monitoring</h3><ul class="tags"><li>Prometheus</li><li>Grafana</li><li>SonarQube</li></ul></div>
       <div class="skill-row"><h3>Tools</h3><ul class="tags"><li>IntelliJ IDEA</li><li>VS Code</li><li>Postman</li><li>Jira</li></ul></div>
     </div>
