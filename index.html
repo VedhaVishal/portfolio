@@ -122,24 +122,29 @@
     </article>
 
     <article class="card feature solo">
+      <a class="shot" href="https://twiggy-genie-red.vercel.app" target="_blank" rel="noopener">
+        <img src="assets/twiggy.webp" alt="Twiggy Genie home screen with chat, voice input and dinner ideas" loading="lazy" width="1912" height="920">
+      </a>
       <div class="feature-body">
         <p class="meta">India AI Open 2026 · Round 2 build</p>
         <h3>Twiggy Genie</h3>
-        <p class="body">Order food from any AI assistant over MCP, or through Genie, its own web agent with voice and Hinglish support.</p>
+        <p class="body">An AI food-ordering system: order from Claude over MCP, or chat with Genie, its own web agent. It finds the food, shows you a preview, places the order only after your yes, and tracks the delivery.</p>
         <ul class="bullets">
-          <li>One shared FastAPI and Postgres backend, exposed through 14 typed MCP tools.</li>
-          <li>Diet, allergen, budget and confirm-before-order rules are enforced in code, not in the prompt. 0 violations across 40 live evals.</li>
-          <li>Custom agent harness on Claude Haiku 5.5 with tool loops, retries, model fallback and spend caps.</li>
-          <li>Red-teamed on the live site with 86 attacks and checks; all five weaknesses found were closed.</li>
+          <li>AI food ordering across 6 cities, with 120 restaurants and 3,000 dishes orderable through one shared FastAPI and Postgres backend and 14 typed MCP tools.</li>
+          <li>Diet, allergen and budget rules enforced in code, not in the prompt: 0 violations across 40 live evals, and all 8 injected restaurant descriptions neutralised.</li>
+          <li>Multi-turn, voice and Hinglish ordering at about $0.001 per request, on a custom agent harness on Claude Haiku 5.5 with tool loops, retries, model fallback and spend caps.</li>
+          <li>Task success raised from 82% to 92%, and 96% on multi-turn scenarios, using a 73-case live evaluation harness to tune prompts and search.</li>
+          <li>Red-teamed the live deployment: zero unauthorised orders and zero cross-user data leaks across 86 attacks and checks, with all five weaknesses found closed.</li>
+          <li>Also remembers past orders ("my usual"), tracks orders live, supports group orders over a shared link and suggests food by time and weather.</li>
         </ul>
         <dl class="stats">
           <div><dt>MCP tools</dt><dd>14</dd></div>
-          <div><dt>Restaurants</dt><dd>120</dd></div>
           <div><dt>Dishes</dt><dd>3,000</dd></div>
-          <div><dt>Violations</dt><dd>0</dd></div>
+          <div><dt>Eval violations</dt><dd>0</dd></div>
+          <div><dt>Per request</dt><dd>~$0.001</dd></div>
         </dl>
         <ul class="tags">
-          <li>Python</li><li>FastAPI</li><li>MCP</li><li>PostgreSQL</li><li>Claude Haiku</li>
+          <li>Python</li><li>FastAPI</li><li>MCP</li><li>PostgreSQL</li><li>Claude Haiku</li><li>Vercel</li>
         </ul>
         <div class="card-links">
           <a class="btn primary" href="https://twiggy-genie-red.vercel.app" target="_blank" rel="noopener">Live site</a>
