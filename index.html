@@ -155,6 +155,59 @@
 
     <article class="card feature solo">
       <div class="feature-body">
+        <p class="meta">RAG and reranker fine-tuning</p>
+        <h3>Better Call Saul</h3>
+        <p class="body">Ask a question about Indian law and get an answer that quotes its source, or a plain “not covered” when the sources don't answer it. A learning project, not legal advice.</p>
+        <ul class="bullets">
+          <li>Correct-law retrieval raised from 17.3% to 64.3% (top-5 hit rate on 300 unseen questions, over 45,242 Act passages) by fine-tuning a reranker on 6,224 real questions and reusing similar past ones.</li>
+          <li>Misleading answers cut from 7 to 2 across 30 unseen long questions in a blind AI-marked test, by extracting the user's questions first and re-checking each statement against its source.</li>
+          <li>Correct answers up from 20 to 25 on an AI-marked 48-question development set, by improving retrieval and keeping verified statements when another one fails.</li>
+          <li>Quotes, numbers and section references are verified in code, and any statement that fails is withheld: 766 of 766 saved quotes matched the stored legal text word for word.</li>
+          <li>Reranker trained on the ILSIC research dataset, so the model is for non-commercial use only. The live chat runs a smaller version than the one measured here.</li>
+        </ul>
+        <dl class="stats">
+          <div><dt>Right law found</dt><dd>64.3%</dd></div>
+          <div><dt>Before</dt><dd>17.3%</dd></div>
+          <div><dt>Quotes matched</dt><dd>766/766</dd></div>
+          <div><dt>Act passages</dt><dd>45,242</dd></div>
+        </dl>
+        <ul class="tags">
+          <li>Python</li><li>PyTorch</li><li>pgvector</li><li>Qwen3</li><li>Ollama</li><li>FastAPI</li>
+        </ul>
+        <div class="card-links">
+          <a class="btn primary" href="https://better-call-saul-puce.vercel.app/" target="_blank" rel="noopener">Live site</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card feature solo">
+      <div class="feature-body">
+        <p class="meta">AI agent · job search</p>
+        <h3>Sara</h3>
+        <p class="body">An AI job search and application agent. It collects new postings every day, scores them against your resume, tailors a resume and cover letter, and fills in the application form for you to approve.</p>
+        <ul class="bullets">
+          <li>Collects postings from 12 sources and 49 company job boards, rotating through 195 countries every 15 days, with isolated Python scrapers and API clients, duplicate removal and daily scheduling.</li>
+          <li>Keeps only eligible roles from the last 15 days, using match scoring with visa, language, citizenship and experience filters, and an 80% threshold for resume tailoring.</li>
+          <li>Fills forms through Claude Code in Chrome. In the default flow every submission needs the user's yes, and a tool-call safety hook blocks actions it doesn't recognise.</li>
+          <li>Writes a resume and cover letter for each job using only facts from the master resume, by passing Claude CLI JSON-schema output through a style filter into PDFs.</li>
+        </ul>
+        <dl class="stats">
+          <div><dt>Job sources</dt><dd>12</dd></div>
+          <div><dt>Company boards</dt><dd>49</dd></div>
+          <div><dt>Countries</dt><dd>195</dd></div>
+          <div><dt>User approval</dt><dd>100%</dd></div>
+        </dl>
+        <ul class="tags">
+          <li>Python</li><li>Claude Code</li><li>Claude in Chrome</li><li>SQLite</li>
+        </ul>
+        <div class="card-links">
+          <a class="btn primary" href="https://github.com/VedhaVishal/Sara" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card feature solo">
+      <div class="feature-body">
         <p class="meta">Freelance project · built solo</p>
         <h3>AI Chat Assistant</h3>
         <p class="body">A chat assistant for my freelance website that answers visitors' questions about services and prices from a validated catalog, and keeps the conversation on track.</p>
